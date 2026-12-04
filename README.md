@@ -1,1 +1,1 @@
-there will be cool text
+Backend developer with 4 years of commercial experience in Go and PHP: microservices, integrations, sync and database performance. Now moving to TypeScript and Node.js. Open to remote work and relocation.
